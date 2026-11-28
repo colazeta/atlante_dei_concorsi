@@ -1,6 +1,6 @@
 # Triage progress
 
-- Updated at UTC: 2026-11-28T18:26:24Z
+- Updated at UTC: 2026-11-28T23:48:55Z
 - Triaged links: 340
 - Kept for review: 230
 - Excluded/deprioritised: 110
