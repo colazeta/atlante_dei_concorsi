@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-11T04:40:06Z",
+  "updated_at_utc": "2026-12-11T19:38:04Z",
   "triage_links_read": 340,
   "links_checked": 60,
-  "confirmed_links": 22,
-  "review_links": 38,
+  "confirmed_links": 23,
+  "review_links": 37,
   "progress_events": [
     "Built controlled competition-evidence confirmation layer from fetched candidate links."
   ]
