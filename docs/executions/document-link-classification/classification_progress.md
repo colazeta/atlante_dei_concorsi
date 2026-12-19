@@ -1,5 +1,5 @@
 # Classification progress
 
-- Updated at UTC: 2026-12-19T12:35:52Z
+- Updated at UTC: 2026-12-19T16:46:48Z
 - Universities processed: 80
 - Candidate links observed: 340
